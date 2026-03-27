@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "2e1f5a08-6e15-4202-abf7-35954243efe1",
+    "name": "Promocode",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "15020442"
+  },
+  "item": [
+    {
+      "name": "Get Promocodes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/promocodes",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "promocodes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Promocodes By Id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseURL}}/promocodes/2",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "promocodes",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Promocodes",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept-Language",
+            "value": "en",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"code\": \"SALE15\",\r\n    \"discount_percent\": 15,\r\n    \"activation_limit\": 10,\r\n    \"expires_at\": \"2026-04-22T15:04:05Z\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/promocodes",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "promocodes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Activate Promocodes",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept-Language",
+            "value": "en",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"code\": \"SALE20\",\r\n    \"email\": \"test@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseURL}}/promocodes/activate",
+          "host": [
+            "{{baseURL}}"
+          ],
+          "path": [
+            "promocodes",
+            "activate"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

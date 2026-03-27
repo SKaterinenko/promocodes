@@ -1,0 +1,5 @@
+ALTER TABLE promocodes
+    ADD COLUMN activation_count INTEGER NOT NULL DEFAULT 0;
+
+ALTER TABLE promocodes
+    ADD COLUMN updated_at TIMESTAMP NOT NULL DEFAULT NOW();
